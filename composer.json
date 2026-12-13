@@ -1,0 +1,55 @@
+{
+    "name": "tradinglookup/tradinglookup-php",
+    "description": "Zero-dependency read-only PHP client for TradingLookup CC BY 4.0 open financial datasets (prop firms, retail CFD loss rates, economic calendar, global market hours, and UK crypto register).",
+    "type": "library",
+    "license": "MIT",
+    "homepage": "https://tradinglookup.com/data/",
+    "keywords": [
+        "tradinglookup",
+        "finance",
+        "trading",
+        "prop-firms",
+        "cfd-loss-rates",
+        "economic-calendar",
+        "market-hours",
+        "uk-crypto-licence-tracker",
+        "open-data",
+        "mcp"
+    ],
+    "authors": [
+        {
+            "name": "TradingLookup",
+            "homepage": "https://tradinglookup.com/data/"
+        }
+    ],
+    "support": {
+        "docs": "https://tradinglookup.com/mcp",
+        "source": "https://github.com/tradinglookup/tradinglookup-php",
+        "issues": "https://github.com/tradinglookup/tradinglookup-php/issues"
+    },
+    "require": {
+        "php": ">=8.1",
+        "ext-json": "*"
+    },
+    "suggest": {
+        "ext-curl": "Recommended for HTTP transport; falls back automatically to native PHP HTTP streams."
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5 || ^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "TradingLookup\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "TradingLookup\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
